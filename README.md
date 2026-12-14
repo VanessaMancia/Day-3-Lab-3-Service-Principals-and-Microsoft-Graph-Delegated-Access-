@@ -82,9 +82,7 @@ SC300-Lab-Graph: public client flows enabled, only Microsoft Graph `User.Read` (
 - [ ] No token file written; P2 license allocation unchanged
 
 ## Findings / notes
-- <What happened: consent prompt wording, extra "approve sign-in" step, MFA, anything different from the guide.>
-- The 403 is the intended result. I did **not** add permissions to "fix" it.
-- <If signed in as SC300-Lab-Admin: the account held an active Cloud Application Administrator role during this lab, and /users was still denied. App scopes, not user roles, limit a delegated token.>
+- Sign-in logs showed an Interrupted event (consent prompt, device code flow, client credential type None, MFA satisfied by token claim) followed by a Success event about 3 minutes later after user consent.
 
 ## Cleanup / state after lab
 - SC300-Lab-Graph and its user consent are kept as lab evidence. <Or: user consent revoked on DATE.>
