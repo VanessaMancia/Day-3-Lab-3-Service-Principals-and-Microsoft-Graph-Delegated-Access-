@@ -51,7 +51,8 @@ SC300-Lab-Graph: public client flows enabled, only Microsoft Graph `User.Read` (
 *Figure 3.3 – Microsoft confirms sign-in to SC300-Lab-Graph on the device.*
 
 ### 5–7. Results: allowed vs. denied
-![Figure 3.4](screenshots/day-03/lab-03/04-result-200-403.png)
+<img width="531" height="227" alt="image" src="https://github.com/user-attachments/assets/13e88aed-31ab-4bff-9627-2cd20fa2cfc8" />
+
 *Figure 3.4 – Client summary: /me = 200, identity verified, /users = 403, no secret used, no tokens persisted.*
 
 ### 8. Verify in Entra
