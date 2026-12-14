@@ -46,7 +46,8 @@ SC300-Lab-Graph: public client flows enabled, only Microsoft Graph `User.Read` (
 *Figure 3.2 – Consent prompt for SC300-Lab-Graph requesting only "Sign in and read your profile." Accepted for this user only.*
 
 ### 4. Device authorized
-![Figure 3.3](screenshots/day-03/lab-03/03-device-authorized.png)
+<img width="222" height="166" alt="image" src="https://github.com/user-attachments/assets/15a58eed-cdb4-4b83-b9de-43a9545b648c" />
+
 *Figure 3.3 – Microsoft confirms sign-in to SC300-Lab-Graph on the device.*
 
 ### 5–7. Results: allowed vs. denied
