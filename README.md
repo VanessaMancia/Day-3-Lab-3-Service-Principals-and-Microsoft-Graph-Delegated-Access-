@@ -60,8 +60,9 @@ SC300-Lab-Graph: public client flows enabled, only Microsoft Graph `User.Read` (
 
 *Figure 3.5 – Sign-in logs for SC300-Lab-Graph: Interrupted at the consent step (6:00 PM), then Success after user consent (6:04 PM).*
 
-![Figure 3.6](screenshots/day-03/lab-03/06-user-consent-record.png)
-*Figure 3.6 – Enterprise app permissions: User.Read granted through user consent, not admin consent.*
+<img width="725" height="430" alt="image" src="https://github.com/user-attachments/assets/df5c72b7-99a3-4602-bf42-fc590699764a" />
+
+*Figure 3.6 – Enterprise app permissions: User.Read, openid and profile granted through user consent by one user; no admin (tenant-wide) consent.*
 
 ## Results
 | Check | Expected | Actual |
