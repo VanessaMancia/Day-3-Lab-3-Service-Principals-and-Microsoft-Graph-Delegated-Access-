@@ -36,11 +36,13 @@ SC300-Lab-Graph: public client flows enabled, only Microsoft Graph `User.Read` (
 ### 2. Run the client
 `python3 graph-profile.py --tenant <TENANT_ID> --client <CLIENT_ID> --username <LAB_USERNAME>`
 
-![Figure 3.1](screenshots/day-03/lab-03/01-client-started.png)
-*Figure 3.1 – Client requests a device authorization and displays Microsoft's verification address (device code redacted).*
+<img width="856" height="97" alt="image" src="https://github.com/user-attachments/assets/48f36e5f-a2d6-4742-8311-1423f087e65d" />
+
+*Figure 3.1 – Client requests a device authorization and displays Microsoft's verification address.*
 
 ### 3. Sign in and consent (user only)
-![Figure 3.2](screenshots/day-03/lab-03/02-user-consent.png)
+<img width="221" height="292" alt="image" src="https://github.com/user-attachments/assets/327f4c74-e674-4ae8-ae57-ea04a581c9ba" />
+
 *Figure 3.2 – Consent prompt for SC300-Lab-Graph requesting only "Sign in and read your profile." Accepted for this user only.*
 
 ### 4. Device authorized
