@@ -56,8 +56,9 @@ SC300-Lab-Graph: public client flows enabled, only Microsoft Graph `User.Read` (
 *Figure 3.4 – Client summary: /me = 200, identity verified, /users = 403, no secret used, no tokens persisted.*
 
 ### 8. Verify in Entra
-![Figure 3.5](screenshots/day-03/lab-03/05-signin-log.png)
-*Figure 3.5 – Sign-in log entry for SC300-Lab-Graph (checked both interactive and interrupted events).*
+<img width="725" height="297" alt="image" src="https://github.com/user-attachments/assets/4abb32fb-93f6-466d-b377-b8645fe6451c" />
+
+*Figure 3.5 – Sign-in logs for SC300-Lab-Graph: Interrupted at the consent step (6:00 PM), then Success after user consent (6:04 PM).*
 
 ![Figure 3.6](screenshots/day-03/lab-03/06-user-consent-record.png)
 *Figure 3.6 – Enterprise app permissions: User.Read granted through user consent, not admin consent.*
